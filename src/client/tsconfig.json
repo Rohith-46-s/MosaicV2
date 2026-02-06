@@ -14,7 +14,6 @@
 
     "tsBuildInfoFile": "../../dist/client/tsconfig.tsbuildinfo"
   },
-  // https://github.com/Microsoft/TypeScript/issues/25636
   "include": ["**/*", "**/*.json"],
   "exclude": ["**/*.test.ts"],
   "references": [{ "path": "../shared" }]
